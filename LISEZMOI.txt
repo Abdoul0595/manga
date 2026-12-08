@@ -1,0 +1,18 @@
+GALERIE ANIME - MODE D'EMPLOI
+
+1. Ouvrez galerie-anime.html dans votre navigateur (double-clic).
+2. Les images sont dans le dossier images/, nommées <personnage>-1.jpeg,
+   <personnage>-2.jpeg... La première sert de vignette ; cliquez sur une
+   carte pour voir toutes les images du personnage.
+3. Pour ajouter une image : copiez-la dans images/ puis augmentez la valeur
+   n_img du personnage dans galerie-anime.html.
+4. Le bouton "Importer des images" permet aussi d'essayer des images sans
+   toucher aux fichiers : le nom du fichier doit contenir le nom de famille
+   du personnage.
+
+Death Note : Light Yagami, L Lawliet, Ryuk, Misa Amane, Near
+Dr. Stone : Senku Ishigami, Taiju Oki, Yuzuriha Ogawa, Gen Asagiri, Tsukasa Shishio
+Classroom of the Elite : Kiyotaka Ayanokoji, Suzune Horikita, Kikyo Kushida,
+Kei Karuizawa, Yosuke Hirata
+
+Usage personnel uniquement : les personnages et images appartiennent à leurs ayants droit.
